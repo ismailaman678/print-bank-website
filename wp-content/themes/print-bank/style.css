@@ -1,0 +1,183 @@
+
+/*
+Theme Name: Print Bank
+Author: Ismail
+Description: Custom responsive WordPress theme for The Print Bank.
+Version: 1.0
+*/
+
+@font-face {
+    font-family: 'DM Sans';
+    src: url('assets/DMSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'DM Sans', sans-serif;
+    color: #1e1e1e;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.hero,
+.hero picture {
+    display: block;
+    width: 100%;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-nav {
+    position: absolute;
+    top: 17px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+
+.hero-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.hero-logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 48%;
+    max-width: none;
+    z-index: 2;
+}
+
+.about {
+    padding: 65px 10%;
+    background: #fff;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about h1 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 0 0 24px;
+}
+
+.about p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0 0 18px;
+}
+
+.services {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 8% 40px;
+    text-align: center;
+}
+
+.services p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 0 5% 45px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .hero-nav {
+        top: 17px;
+        left: 20px;
+        right: 20px;
+    }
+
+    .hero-nav a {
+        font-size: 16px;
+    }
+
+    .hero-logo {
+        top: 317px;
+        left: 20px;
+        width: 362px;
+        transform: none;
+    }
+
+    .about {
+        padding: 40px 22px;
+    }
+
+    .about h1 {
+        font-size: 24px;
+    }
+
+    .about p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .services {
+        padding: 20px 22px 30px;
+    }
+
+    .services p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0 18px 30px;
+    }
+}
